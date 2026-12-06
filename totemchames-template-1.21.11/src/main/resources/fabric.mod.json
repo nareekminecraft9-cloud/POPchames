@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "totemchames",
+	"version": "${version}",
+	"name": "TOTEMCHAMES",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/totemchames/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.TOTEMCHAMES"
+		],
+		"client": [
+			"com.example.client.TOTEMCHAMESClient"
+		]
+	},
+	"mixins": [
+		"totemchames.mixins.json",
+		{
+			"config": "totemchames.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
