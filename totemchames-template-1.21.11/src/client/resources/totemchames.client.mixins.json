@@ -1,16 +1,11 @@
 {
-	"required": true,
-	"package": "com.example.client.mixin",
-	"compatibilityLevel": "JAVA_21",
-	"client": [
-  "ExampleClientMixin",
-  "TotemPopMixin"
-		"ExampleClientMixin"
-	],
-	"injectors": {
-		"defaultRequire": 1
-	},
-	"overwrites": {
-		"requireAnnotations": true
-	}
+  "required": true,
+  "package": "com.example.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "TotemPopMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }
